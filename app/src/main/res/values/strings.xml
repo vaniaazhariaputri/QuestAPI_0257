@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">QuestAPI_0252</string>
+    <string name="entry_siswa">Entry Siswa</string>
+    <string name="btn_submit">Simpan</string>
+    <string name="nama">Nama</string>
+    <string name="alamat">Alamat</string>
+    <string name="telpon">Telpon</string>
+    <string name="required_field">* wajib diisi</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="retry">Coba lagi</string>
+    <string name="back">Kembali</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="nama1">Nama</string>
+    <string name="alamat1">Alamat</string>
+    <string name="telpon1">Telpon</string>
+    <string name="attention">Attention</string>
+    <string name="tanya">Apakah anda yakin untuk menghapus?</string>
+    <string name="no">No</string>
+    <string name="yes">Yes</string>
+    <string name="detail_siswa">Detail Siswa</string>
+    <string name="edit_siswa">Edit Siswa</string>
+
+</resources>
